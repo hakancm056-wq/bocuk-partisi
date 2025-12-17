@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudiş & Melihkuş Aşk Testi</title>
+    <style>
+        body {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            min-height: 100vh; margin: 0; background-color: #fce4ec; font-family: sans-serif;
+            text-align: center; overflow: hidden;
+        }
+        h1 { color: #d81b60; font-size: 32px; margin-bottom: 10px; }
+        #resim-alani { margin: 20px 0; }
+        #ana-resim {
+            width: 450px; /* Resim artık daha büyük başlıyor */
+            border: 8px solid white; border-radius: 25px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3); transition: transform 0.3s ease;
+        }
+        .buton-grubu { display: flex; gap: 30px; justify-content: center; align-items: center; margin-top: 20px; }
+        button {
+            padding: 18px 30px; font-size: 20px; font-weight: bold; cursor: pointer;
+            border: none; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        #melih-btn { 
+            background-color: #2196f3; color: white; 
+            transition: transform 0.2s ease; /* Sadece Melih butonu büyüyecek */
+        }
+        #sude-btn { 
+            background-color: #f48fb1; color: white; 
+            transform: scale(1) !important; /* Sude butonu hep aynı boyutta kalır */
+        }
+        #mesaj { margin-top: 50px; font-size: 24px; font-weight: bold; color: #880e4f; min-height: 40px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Sudiş & Melihkuş Aşk Testi</h1>
+        <div id="resim-alani">
+            <img id="ana-resim" src="ab.jpg" alt="Aşk">
+        </div>
+        <h2 id="soru">Sence kim daha çok seviyor?</h2>
+        <div class="buton-grubu">
+            <button id="melih-btn" onclick="melihBuyut()">Melih daha çok seviyor</button>
+            <button id="sude-btn" onclick="sudeTiklandi()">Sude daha çok seviyor</button>
+        </div>
+        <div id="mesaj"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
